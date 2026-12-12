@@ -60,17 +60,17 @@ FIELDS = [
     {"key": "cgpa", "label": "CGPA", "icon": "📈", "section": "Academics",
      "kind": "float", "min": 0, "max": 10, "step": 0.01, "slider_step": 0.1},
     {"key": "internships", "label": "Internships", "icon": "💼", "section": "Experience",
-     "kind": "int", "min": 0, "max": 10, "step": 1, "slider_step": 1},
+     "kind": "int", "min": 0, "max": 5, "step": 1, "slider_step": 1},
     {"key": "projects", "label": "Projects", "icon": "🛠️", "section": "Experience",
-     "kind": "int", "min": 0, "max": 20, "step": 1, "slider_step": 1},
+     "kind": "int", "min": 0, "max": 10, "step": 1, "slider_step": 1},
     {"key": "experience_years", "label": "Experience (years)", "icon": "⏳", "section": "Experience",
      "kind": "float", "min": 0, "max": 5, "step": 0.1, "slider_step": 0.5},
     {"key": "programming_languages", "label": "Programming Languages", "icon": "💻", "section": "Skills",
-     "kind": "int", "min": 0, "max": 10, "step": 1, "slider_step": 1},
+     "kind": "int", "min": 0, "max": 5, "step": 1, "slider_step": 1},
     {"key": "certifications", "label": "Certifications", "icon": "🏅", "section": "Skills",
-     "kind": "int", "min": 0, "max": 15, "step": 1, "slider_step": 1},
+     "kind": "int", "min": 0, "max": 10, "step": 1, "slider_step": 1},
     {"key": "skills_score", "label": "Skills Score", "icon": "🧠", "section": "Skills",
-     "kind": "float", "min": 0, "max": 100, "step": 0.1, "slider_step": 1},
+     "kind": "float", "min": 2, "max": 38.5, "step": 0.1, "slider_step": 0.5},
 ]
 FIELD_BY_KEY = {f["key"]: f for f in FIELDS}
 
@@ -602,7 +602,7 @@ footer b{color:var(--sage)}
       box.innerHTML=h+'</div>';
       box.addEventListener('change',clearBad);
     } else {
-      var mid=(f.max/2), mm=(f.max%2===0)?mid:mid.toFixed(1);
+      var mid=(f.min+f.max)/2, mm=(mid%1===0)?mid:mid.toFixed(2).replace(/0+$/,'').replace(/\.$/,'');
       box.innerHTML=
         '<div class="row"><label for="'+f.key+'">'+f.icon+' '+esc(f.label)+'</label>'+
         '<div class="numwrap"><input class="num" id="'+f.key+'" type="number" inputmode="decimal" min="'+f.min+'" max="'+f.max+'" step="'+f.step+'" placeholder="0">'+
