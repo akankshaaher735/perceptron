@@ -60,7 +60,7 @@ FIELDS = [
     {"key": "cgpa", "label": "CGPA", "icon": "📈", "section": "Academics",
      "kind": "float", "min": 0, "max": 10, "step": 0.01, "slider_step": 0.1},
     {"key": "internships", "label": "Internships", "icon": "💼", "section": "Experience",
-     "kind": "int", "min": 0, "max": 50, "step": 1, "slider_step": 1},
+     "kind": "int", "min": 0, "max": 10, "step": 1, "slider_step": 1},
     {"key": "projects", "label": "Projects", "icon": "🛠️", "section": "Experience",
      "kind": "int", "min": 0, "max": 20, "step": 1, "slider_step": 1},
     {"key": "experience_years", "label": "Experience (years)", "icon": "⏳", "section": "Experience",
