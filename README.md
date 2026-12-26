@@ -19,6 +19,12 @@ This project uses the **Perceptron Algorithm**, a supervised Machine Learning al
 
 The model is trained to learn patterns from student data and classify the placement outcome based on the input features.
 
+## Inputs and evaluation
+
+The trained scikit-learn Perceptron uses eight inputs: education level, CGPA, internships, projects, programming languages, certifications, experience years and skills score. It predicts a binary Placed / Not Placed label. The classifier does not provide probability estimates.
+
+The education-level encoding must be verified against the training data. The training dataset source, train/test split and held-out performance metrics are not documented in this README. These should be recorded before relying on model performance. This educational model should not be used to screen candidates or make hiring decisions.
+
 ## 🛠️ Technologies Used
 
 - **Python** – Core programming language
