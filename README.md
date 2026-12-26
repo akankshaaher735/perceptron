@@ -1,4 +1,4 @@
-# 🌿 Perceptra AI – Placement Prediction System
+# Perceptra AI — Student placement prediction using a Perceptron model.
 
 **Perceptra AI** is a Machine Learning-based web application that predicts a student's placement outcome using a trained **Perceptron Model**. It analyzes the provided student profile and generates an instant placement prediction through a simple and interactive interface.
 
