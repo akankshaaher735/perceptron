@@ -4,6 +4,10 @@
 
 🔗 **Live Application:** https://perceptron-3.onrender.com/
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## 🚀 Features
 
 - **Placement Prediction:** Predicts placement outcomes using a trained Perceptron model.
